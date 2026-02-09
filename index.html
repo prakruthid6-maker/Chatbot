@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Concierge | Premium AI Support</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="chat-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">🎓</div>
+                <div class="brand-info">
+                    <h1>College AI</h1>
+                    <span>Live Assistant</span>
+                </div>
+            </div>
+
+            <div class="quick-stats">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #e0e7ff; color: #6366f1;">📅</div>
+                    <div class="stat-info">
+                        <p>Admission 2024</p>
+                        <h4>Phase 2 Open</h4>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #fdf2f8; color: #ec4899;">💡</div>
+                    <div class="stat-info">
+                        <p>Quick Help</p>
+                        <h4>24/7 Support</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-footer" style="margin-top: auto;">
+                <p style="font-size: 0.7rem; color: var(--text-muted);">© 2024 College Helpdesk</p>
+            </div>
+        </aside>
+
+        <!-- Main Chat -->
+        <main class="chat-main">
+            <header class="chat-header">
+                <div class="header-info">
+                    <h2 style="font-size: 1.1rem; color: var(--text-dark);">Personal Concierge</h2>
+                    <p style="font-size: 0.75rem; color: var(--text-muted);">How can I assist your journey today?</p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-icon" title="Clear Chat" id="clear-btn">
+                        <i data-lucide="trash-2"></i>
+                    </button>
+                    <button class="btn-icon" title="Info">
+                        <i data-lucide="info"></i>
+                    </button>
+                </div>
+            </header>
+
+            <div class="messages-wrapper" id="chat-messages">
+                <!-- Welcome Message -->
+                <div class="message bot">
+                    <div class="bubble">
+                        Greetings! I'm your dedicated College Concierge. I can help with admissions, timings, library
+                        queries, and much more. What's on your mind? ✨
+                    </div>
+                    <span class="timestamp" id="last-seen">Just now</span>
+                </div>
+            </div>
+
+            <div class="typing" id="typing-indicator">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+
+            <div class="suggestions-container" id="suggestions">
+                <div class="suggestion-chip">Admissions 2024</div>
+                <div class="suggestion-chip">Fee Structure</div>
+                <div class="suggestion-chip">Hostel Life</div>
+                <div class="suggestion-chip">Library Hours</div>
+            </div>
+
+            <footer class="chat-footer">
+                <form id="chat-form" class="input-wrapper">
+                    <input type="text" id="user-input" placeholder="Ask anything about the college..."
+                        autocomplete="off">
+                    <div class="action-btns">
+                        <button type="button" class="btn-voice" id="voice-btn" title="Voice Search">
+                            <i data-lucide="mic"></i>
+                        </button>
+                        <button type="submit" class="btn-send" id="send-btn">
+                            <i data-lucide="send"></i>
+                        </button>
+                    </div>
+                </form>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Init Lucide
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
